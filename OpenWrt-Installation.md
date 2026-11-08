@@ -4,11 +4,11 @@
 在下载安装包前，你需要知道路由器的 CPU 架构。
 * 登录路由器 LuCI 后台，点击 **状态 (Status) -> 概览 (Overview)**。
 * 找到 **架构 (Architecture)** 或 **Target Platform**（例如 `aarch64_cortex-a53`、`x86_64`、`mipsel_24kc`）。
-* 去 [Releases](https://github.com/ilxp/admask/releases) 页面下载对应架构的 `AdMask-xxx-openwrt-xx.xx.tar.gz` 或 `.ipk` 安装包。
+* 去 [Releases](https://github.com/ilxp/admask/releases) 页面下载对应架构的 `AdMask-xxx-openwrt-xx.xx.tar.gz` 安装包。
 
 ## 2. 安装 IPK
 * 进入 LuCI 后台 -> **系统 (System) -> 软件包 (Software)**。
-* 点击 **上传软件包 (Upload Package)**，选择刚刚下载的 `.ipk` 文件。
+* 点击 **上传软件包 (Upload Package)**，选择刚刚下载的 `.apk` 文件。
 * 点击 **安装 (Install)**，等待安装完成。
 
 ## 3. 下载 CA 证书
